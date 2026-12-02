@@ -2,7 +2,7 @@
 Effective Date: December 2, 2026
 Last Updated: December 2, 2026
 Application Name: Meetora (com.aistudio.meetora.m7q4kp)
-Developer / Data Controller: Gaurav Kumar
+Developer / Data Controller: Gaurav Kumar,
 Contact Email: alexhardenberg59@gmail.com
 1. Overview
 Meetora ("we", "our", or "us") operates the Meetora mobile application, a matrimony and relationship discovery platform designed for verified adults seeking marriage and lifelong partnership.
@@ -84,6 +84,6 @@ To exercise any of these rights, contact us at alexhardenberg59@gmail.com
 We may update this Privacy Policy from time to time to reflect new features, legal requirements, or security improvements. Any updates will be posted at this URL with a revised "Last Updated" date. Continued use of Meetora after updates take effect constitutes acceptance of the revised policy.
 10. Contact Us
 If you have questions, safety concerns, or privacy requests regarding Meetora, contact:
-Developer / Team: Gaurav Kumar
-Email: alexhardenberg59@gmail.com
+Developer / Team: Gaurav Kumar,
+Email: alexhardenberg59@gmail.com,
 Phone number: +919068163859
