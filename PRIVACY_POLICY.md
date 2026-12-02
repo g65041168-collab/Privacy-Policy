@@ -1,7 +1,7 @@
 # Privacy Policy of Meetora
-Effective Date: December 2, 2026
-Last Updated: December 2, 2026
-Application Name: Meetora (com.aistudio.meetora.m7q4kp)
+Effective Date: December 2, 2026 , 
+Last Updated: December 2, 2026 , 
+Application Name: Meetora (com.aistudio.meetora.m7q4kp) , 
 Developer / Data Controller: Gaurav Kumar,
 Contact Email: alexhardenberg59@gmail.com
 1. Overview
